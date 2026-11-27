@@ -1,17 +1,23 @@
-# gestao_financeira
+Gestão Financeira de Projetos Científicos
+Trabalho da disciplina X - 3º semestre
 
-A new Flutter project.
+Tecnologia
+Flutter / Dart
 
-## Getting Started
+Como rodar
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
+Funcionalidades implementadas
+Login com 3 perfis (coordenador, gestor, consulta)
+Listagem de projetos
+Dashboard com gráfico de despesas por rubrica
+Cadastro e consulta de lançamentos
+Filtros por rubrica, situação e período
+Anexo de comprovante por foto
+Geração de relatório PDF
+Alertas de rubricas próximas do limite
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Observação
+O app está configurado com dados mock (usarMock = true em lib/main.dart).
+Para conectar a uma API real, altere o baseUrl e o usarMock na classe Api.
