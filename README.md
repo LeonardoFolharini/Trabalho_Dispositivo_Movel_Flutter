@@ -1,5 +1,4 @@
 Gestão Financeira de Projetos Científicos
-Trabalho da disciplina X - 3º semestre
 
 Tecnologia
 Flutter / Dart
